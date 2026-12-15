@@ -1,0 +1,312 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/zarzad.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/headadmin.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/admin.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/moderator.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE004"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/budowniczy.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE005"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/helper.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE006"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/czatownik.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE007"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/fury.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE008"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/vip.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE009"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:font/logo_napis.png",
+      "ascent": 10,
+      "height": 50,
+      "chars": ["星"]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\uE000": -66
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/pixel.png",
+      "ascent": -2000,
+      "height": -3,
+      "chars": ["七"]
+    },
+
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/createisland.png",
+      "ascent": 13,
+      "height": 74,
+      "chars": ["⬰"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandmenu.png",
+      "ascent": 18,
+      "height": 95,
+      "chars": ["⥻"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/confirmdisband.png",
+      "ascent": 27,
+      "height": 70,
+      "chars": ["⥹"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandsettings.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥰"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandpermissions.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⬿"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandblockcounts.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⤳"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandmembers.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥊"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandvisitors.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥋"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandalltimevisitors.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥌"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/membermanage.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥎"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/memberrole.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥏"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/topislands.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥐"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandvalue.png",
+      "ascent": 29,
+      "height": 109,
+      "chars": ["⥑"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/upgrades.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⥒"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandbank.png",
+      "ascent": 36,
+      "height": 95,
+      "chars": ["⥓"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandborder.png",
+      "ascent": 36,
+      "height": 95,
+      "chars": ["⥚"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/generatoroneblock.png",
+      "ascent": 36,
+      "height": 95,
+      "chars": ["⬃"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/zwierzetaoneblock.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⛏"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandglobalwarps.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⥛"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandwarps.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⥜"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandwarpmanage.png",
+      "ascent": 36,
+      "height": 98,
+      "chars": ["⥝"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandiconsettings.png",
+      "ascent": 36,
+      "height": 98,
+      "chars": ["⥞"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/rateisland.png",
+      "ascent": 33,
+      "height": 76,
+      "chars": ["⥟"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/islandratings.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⥠"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/coopplayers.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⥡"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/artefaktyoneblock.png",
+      "ascent": 36,
+      "height": 98,
+      "chars": ["⥢"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/asystentoneblock.png",
+      "ascent": 36,
+      "height": 98,
+      "chars": ["⥣"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/skinyoneblock.png",
+      "ascent": 36,
+      "height": 98,
+      "chars": ["⤥"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/systemepokoneblock.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⤦"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/fazyoneblock.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥦"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/questyepokioneblock.png",
+      "ascent": 18,
+      "height": 98,
+      "chars": ["⥧"]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:guis/menus/skyblock/ksiegazakleconeblock.png",
+      "ascent": 36,
+      "height": 131,
+      "chars": ["⤩"]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "italic": false,
+                "underlined": false,
+                "bold": false,
+                "color": "gray",
+                "obfuscated": false,
+                "strikethrough": false,
+                "text": "Mały Klucz"
+              }
+            ]
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/raidkey/key"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/flint"
+    }
+  }
+}

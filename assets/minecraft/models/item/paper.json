@@ -1,0 +1,14 @@
+{
+    "parent":"item/generated",
+    "textures":{
+        "layer0":"item/paper"
+    },
+    "overrides":[
+        { "predicate": { "custom_model_data": 3401}, "model": "item/icons/skyblock/plus"},
+        { "predicate": { "custom_model_data": 3402}, "model": "item/icons/skyblock/minus"},
+        { "predicate": { "custom_model_data": 5712}, "model": "item/icons/skyblock/chest"},
+
+        { "predicate": { "custom_model_data":110007 }, "model": "blank:auto_generated/blank"}
+
+    ]
+}

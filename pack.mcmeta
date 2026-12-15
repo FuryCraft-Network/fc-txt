@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 89,
+		"min_format": [22,0],
+		"max_format": [89,0],
+		"supported_formats": [22,89],
+    "description": "§b§lFuryCraft §7OneBlock §av1.0.0\n§7Oficjalna paczka"
+  }
+}

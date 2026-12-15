@@ -1,0 +1,35 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "italic": false,
+                "underlined": false,
+                "bold": false,
+                "color": "yellow",
+                "obfuscated": false,
+                "strikethrough": false,
+                "text": "Klucz Piratów"
+              }
+            ]
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/frozenkey/key"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/gold_nugget"
+    }
+  }
+}

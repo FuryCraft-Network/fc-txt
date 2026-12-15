@@ -1,0 +1,140 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": [
+          {
+            "text": "",
+            "extra": [
+              {
+                "italic": false,
+                "underlined": false,
+                "bold": false,
+                "color": "gold",
+                "obfuscated": false,
+                "strikethrough": false,
+                "text": "Klucz Miraju"
+              }
+            ]
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/dragonkey/key"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "index": 0,
+      "entries": [
+        {
+          "threshold": 110007.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/blank"
+          }
+        },
+        {
+          "threshold": 110008.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/blue_dragon"
+          }
+        },
+        {
+          "threshold": 110009.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/yellow_dragon"
+          }
+        },
+        {
+          "threshold": 110010.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/dark_dragon"
+          }
+        },
+        {
+          "threshold": 110011.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/green_dragon"
+          }
+        },
+        {
+          "threshold": 110012.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/red_dragon"
+          }
+        },
+        {
+          "threshold": 110013.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/piesek"
+          }
+        },
+        {
+          "threshold": 110014.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/pszczola"
+          }
+        },
+        {
+          "threshold": 110015.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/panda_baby"
+          }
+        },
+        {
+          "threshold": 110016.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/cat_baby"
+          }
+        },
+        {
+          "threshold": 110017.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/rabbit_baby"
+          }
+        },
+        {
+          "threshold": 110018.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/axolotl_baby"
+          }
+        },
+        {
+          "threshold": 110019.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/fox_baby"
+          }
+        },
+        {
+          "threshold": 110020.0,
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/pink_dragon"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/paper"
+      }
+    }
+  }
+}

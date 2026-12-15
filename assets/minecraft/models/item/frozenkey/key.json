@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/keyparent/key",
+  "textures": {
+    "layer0": "minecraft:item/frozenkey"
+  }
+}
